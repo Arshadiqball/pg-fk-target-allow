@@ -1,0 +1,10 @@
+{
+  "schema": [
+    "customers",
+    "products",
+    "taxes"
+  ],
+  "used": [
+    "customers"
+  ]
+}
